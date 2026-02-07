@@ -23,20 +23,24 @@
 // }
 
 
-let numero = prompt("Digite um numero");
+// let numero = prompt("Digite um numero");
 
-numero = Number(numero);
+// numero = Number(numero);
 
-if(numero >=1) {
-   alert("Positivo");
-} else {
+// if(numero >=1) {
+//    alert("Positivo");
+// } else {
     
-}if(numero <=0) {
-   alert("Negativo");
-} else {
+// }if(numero <=0) {
+//    alert("Negativo");
+// } else {
     
+// }
+
+
+for(let num = 1; num <=10 ; num++){
+   alert("7 x" + num + " = " + (7 * num))
 }
-
 
 
 
